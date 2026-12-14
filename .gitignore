@@ -1,0 +1,27 @@
+# مفاتيح وتوقيع: ممنوع يتحفظ في الريبو
+keystore.properties
+*.jks
+*.keystore
+*.p12
+
+# إعدادات الجهاز
+local.properties
+
+# مخرجات البناء والكاش
+build/
+app/build/
+.gradle/
+captures/
+*.apk
+*.aab
+*.ap_
+*.dex
+
+# نسخ احتياطية محلية
+backups/
+
+# ملفات المحرر ونظام التشغيل
+.idea/
+*.iml
+.DS_Store
+Thumbs.db

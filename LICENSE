@@ -1,0 +1,12 @@
+حقوق النشر محفوظة — All rights reserved
+
+هذا المستودع منشور للعرض فقط. لا يُمنح أي ترخيص، صريحًا أو ضمنيًا، لاستخدام الكود
+أو نسخه أو تعديله أو إعادة توزيعه أو نشره أو استخدامه في أي مشروع آخر، كليًا أو جزئيًا.
+
+This repository is published for viewing only. No licence, express or implied, is granted
+to use, copy, modify, redistribute, republish or reuse any part of this code in any other
+project. Copyright (c) the repository owner. All rights reserved.
+
+الاستثناءات — Exceptions: the third-party fonts and the blocklist keep their own licences
+(SIL Open Font License and MIT), and their texts are in `licenses/` and
+`app/src/main/assets/block/LICENSE.txt`.
